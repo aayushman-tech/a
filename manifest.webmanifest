@@ -1,0 +1,13 @@
+{
+  "name": "LumaStudy — On-device AI",
+  "short_name": "LumaStudy",
+  "description": "A private study helper whose AI runs inside your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ee",
+  "theme_color": "#f8f5ee",
+  "icons": [
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
